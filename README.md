@@ -59,3 +59,23 @@ karim_trabelsi:
     - pytest, Git
 
   philosophy: "Rigorous experiments, reproducible results, and honest evaluation."
+  current_focus:
+  building:
+    - RiskEval: statistical evaluation of machine learning models
+    - Reproducible experiments and validation protocols
+    - A stronger portfolio in statistical machine learning
+
+  learning:
+    - Statistical learning and model validation
+    - Statistical inference and uncertainty quantification
+    - Time series and quantitative methods (R and Python)
+
+  exploring:
+    - Model risk and financial risk analytics
+    - Generalization and reliability of machine learning systems
+    - Applied mathematics for machine learning
+
+  open_to:
+    - Academic internships in machine learning and statistical modeling
+    - Model evaluation and quantitative risk projects
+    - Remote research collaborations
